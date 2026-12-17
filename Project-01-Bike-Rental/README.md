@@ -37,16 +37,16 @@ The project uses a structured exploratory data analysis approach covering:
 ## Selected Visual Insights
 
 ### Annual Growth
-![Annual Growth](./images/fig01_annual_growth.png)
+![Annual Growth](./images/f1.png)
 
 ### Customer Segment Relationship
-![Casual vs Registered](./images/fig02_casual_vs_registered.png)
+![Casual vs Registered](./images/f2.png)
 
 ### Working Day Behavior
-![Working Day Pattern](./images/fig05_workingday_pattern.png)
+![Working Day Pattern](./images/f3.png)
 
 ### 24-Month Demand Trend
-![Monthly Trend](./images/fig13_monthly_trend.png)
+![Monthly Trend](./images/f4.png)
 
 ## Business Insights
 
